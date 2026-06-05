@@ -1,0 +1,38 @@
+table us_population_county_area
+	lineageTag: 87ed386c-dcc6-46ed-8e7c-815592c16ce2
+	sourceLineageTag: [dbo].[us_population_county_area]
+
+	column AA
+		dataType: string
+		lineageTag: 516a1c58-7f1f-43ff-a0d2-8adfd93faaef
+		sourceLineageTag: AA
+		summarizeBy: none
+		sourceColumn: AA
+
+		annotation SummarizationSetBy = Automatic
+
+	column Aruba
+		dataType: string
+		lineageTag: cc7ea51b-ff0f-4305-a904-1fe632848439
+		sourceLineageTag: Aruba
+		summarizeBy: none
+		sourceColumn: Aruba
+
+		annotation SummarizationSetBy = Automatic
+
+	column 180
+		dataType: int64
+		formatString: 0
+		lineageTag: fb08d198-2d7c-4de8-b819-858a5d8b8c50
+		sourceLineageTag: 180
+		summarizeBy: sum
+		sourceColumn: 180
+
+		annotation SummarizationSetBy = Automatic
+
+	partition us_population_county_area = entity
+		mode: directLake
+		source
+			entityName: us_population_county_area
+			expressionSource: 'DirectLake - sampledata_br'
+

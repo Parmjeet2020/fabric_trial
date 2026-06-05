@@ -1,0 +1,8 @@
+relationship 3792354e-79e3-d96b-cdd3-3286337360ee
+	fromColumn: city_safety_seattle.latitude
+	toColumn: nyc_taxi_yellow_2020_1.endLat
+
+relationship 4d152401-2602-1f9a-7793-0090300dfc64
+	fromColumn: publicholidays.date
+	toColumn: nyc_taxi_yellow_2020_1.tpepDropoffDateTime
+

@@ -1,0 +1,114 @@
+table city_safety_seattle
+	lineageTag: 03fec82b-8577-48bb-8dff-001eab536552
+	sourceLineageTag: [dbo].[city_safety_seattle]
+
+	column dataType
+		dataType: string
+		lineageTag: 38def552-a6db-486b-8dc9-81bc49286589
+		sourceLineageTag: dataType
+		summarizeBy: none
+		sourceColumn: dataType
+
+		annotation SummarizationSetBy = Automatic
+
+	column dataSubtype
+		dataType: string
+		lineageTag: 5c146398-df94-491e-b5ca-45b2fe85dcd2
+		sourceLineageTag: dataSubtype
+		summarizeBy: none
+		sourceColumn: dataSubtype
+
+		annotation SummarizationSetBy = Automatic
+
+	column dateTime
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: e8ef8367-9fad-4bbd-90cb-8f5994ecd153
+		sourceLineageTag: dateTime
+		summarizeBy: none
+		sourceColumn: dateTime
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: 876c07de-3587-44ab-860d-b821bbb579e4
+		sourceLineageTag: category
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column subcategory
+		dataType: string
+		lineageTag: 7f66c8f3-766a-42d2-8abf-405848db805f
+		sourceLineageTag: subcategory
+		summarizeBy: none
+		sourceColumn: subcategory
+
+		annotation SummarizationSetBy = Automatic
+
+	column status
+		dataType: string
+		lineageTag: 5905f17b-2622-4e73-9394-e4e23b6aabe9
+		sourceLineageTag: status
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = Automatic
+
+	column address
+		dataType: string
+		lineageTag: ab66717b-8e7c-4e62-b009-3dd62c11b897
+		sourceLineageTag: address
+		summarizeBy: none
+		sourceColumn: address
+
+		annotation SummarizationSetBy = Automatic
+
+	column latitude
+		dataType: double
+		lineageTag: f35450af-6181-4a1d-92a2-2cf75fb36546
+		sourceLineageTag: latitude
+		summarizeBy: none
+		sourceColumn: latitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column longitude
+		dataType: double
+		lineageTag: 9f509219-4909-4931-b581-bf9b3c504c2d
+		sourceLineageTag: longitude
+		summarizeBy: sum
+		sourceColumn: longitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column source
+		dataType: string
+		lineageTag: ff52ea8d-6164-4aba-b42b-fd26f5df0aeb
+		sourceLineageTag: source
+		summarizeBy: none
+		sourceColumn: source
+
+		annotation SummarizationSetBy = Automatic
+
+	column extendedProperties
+		dataType: string
+		lineageTag: 25e170e7-bcec-47a6-807d-249f5ced1178
+		sourceLineageTag: extendedProperties
+		summarizeBy: none
+		sourceColumn: extendedProperties
+
+		annotation SummarizationSetBy = Automatic
+
+	partition city_safety_seattle = entity
+		mode: directLake
+		source
+			entityName: city_safety_seattle
+			expressionSource: 'DirectLake - sampledata_br'
+

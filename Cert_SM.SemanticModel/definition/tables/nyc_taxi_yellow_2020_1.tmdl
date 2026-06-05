@@ -1,0 +1,225 @@
+table nyc_taxi_yellow_2020_1
+	lineageTag: 2e83941b-7684-49cf-b104-b15e3293d943
+	sourceLineageTag: [dbo].[nyc_taxi_yellow_2020_1]
+
+	column vendorID
+		dataType: string
+		lineageTag: acbda63c-5a85-480d-81ea-49a3700cd6db
+		sourceLineageTag: vendorID
+		summarizeBy: none
+		sourceColumn: vendorID
+
+		annotation SummarizationSetBy = Automatic
+
+	column tpepPickupDateTime
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 1d50ac41-28a3-4737-ae0c-150d0c8ccf6b
+		sourceLineageTag: tpepPickupDateTime
+		summarizeBy: none
+		sourceColumn: tpepPickupDateTime
+
+		annotation SummarizationSetBy = Automatic
+
+	column tpepDropoffDateTime
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 735d6c98-bf60-4cf7-8776-ec0cba25514d
+		sourceLineageTag: tpepDropoffDateTime
+		summarizeBy: none
+		sourceColumn: tpepDropoffDateTime
+
+		annotation SummarizationSetBy = Automatic
+
+	column passengerCount
+		dataType: int64
+		formatString: 0
+		lineageTag: 06f88066-7441-4591-9429-653b63742169
+		sourceLineageTag: passengerCount
+		summarizeBy: sum
+		sourceColumn: passengerCount
+
+		annotation SummarizationSetBy = Automatic
+
+	column tripDistance
+		dataType: double
+		lineageTag: 1e456506-92ea-4aec-a7c8-568d824d790a
+		sourceLineageTag: tripDistance
+		summarizeBy: sum
+		sourceColumn: tripDistance
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column puLocationId
+		dataType: string
+		lineageTag: 4498c159-c4d0-4e32-b945-9953a0b7d472
+		sourceLineageTag: puLocationId
+		summarizeBy: none
+		sourceColumn: puLocationId
+
+		annotation SummarizationSetBy = Automatic
+
+	column doLocationId
+		dataType: string
+		lineageTag: 1bcfca91-6a47-4c29-be20-5770db3951b0
+		sourceLineageTag: doLocationId
+		summarizeBy: none
+		sourceColumn: doLocationId
+
+		annotation SummarizationSetBy = Automatic
+
+	column startLon
+		dataType: double
+		lineageTag: 8a5416fb-29b2-49ea-a61e-9698f1c052cc
+		sourceLineageTag: startLon
+		summarizeBy: sum
+		sourceColumn: startLon
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column startLat
+		dataType: double
+		lineageTag: 04a40bd9-b14e-44e4-b387-9f0b26250b2d
+		sourceLineageTag: startLat
+		summarizeBy: sum
+		sourceColumn: startLat
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column endLon
+		dataType: double
+		lineageTag: 0505155c-1858-415c-ac32-f3f48c37536b
+		sourceLineageTag: endLon
+		summarizeBy: sum
+		sourceColumn: endLon
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column endLat
+		dataType: double
+		lineageTag: 146c6d3f-ed05-4c09-a3bf-983c1f772f71
+		sourceLineageTag: endLat
+		summarizeBy: none
+		sourceColumn: endLat
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column rateCodeId
+		dataType: int64
+		formatString: 0
+		lineageTag: f42e6602-eaf5-4532-969b-c721d21be7e0
+		sourceLineageTag: rateCodeId
+		summarizeBy: count
+		sourceColumn: rateCodeId
+
+		annotation SummarizationSetBy = Automatic
+
+	column storeAndFwdFlag
+		dataType: string
+		lineageTag: 30a24c15-fd8f-4c89-83bd-a24615e7ed69
+		sourceLineageTag: storeAndFwdFlag
+		summarizeBy: none
+		sourceColumn: storeAndFwdFlag
+
+		annotation SummarizationSetBy = Automatic
+
+	column paymentType
+		dataType: string
+		lineageTag: 66dc98c1-55f3-41b1-81a9-142d13efe8df
+		sourceLineageTag: paymentType
+		summarizeBy: none
+		sourceColumn: paymentType
+
+		annotation SummarizationSetBy = Automatic
+
+	column fareAmount
+		dataType: double
+		lineageTag: fc76139b-cf35-416c-8691-69fe3e044929
+		sourceLineageTag: fareAmount
+		summarizeBy: sum
+		sourceColumn: fareAmount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column extra
+		dataType: double
+		lineageTag: d97302fb-0586-4a57-af69-1c9922f541ce
+		sourceLineageTag: extra
+		summarizeBy: sum
+		sourceColumn: extra
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column mtaTax
+		dataType: double
+		lineageTag: 82155126-6263-446a-a5ad-e0c50803a604
+		sourceLineageTag: mtaTax
+		summarizeBy: sum
+		sourceColumn: mtaTax
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column improvementSurcharge
+		dataType: string
+		lineageTag: d62cd9df-912f-41ee-9cd8-f069fab3d76a
+		sourceLineageTag: improvementSurcharge
+		summarizeBy: none
+		sourceColumn: improvementSurcharge
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipAmount
+		dataType: double
+		lineageTag: bda59107-087e-494f-91cf-94622ca82e57
+		sourceLineageTag: tipAmount
+		summarizeBy: sum
+		sourceColumn: tipAmount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column tollsAmount
+		dataType: double
+		lineageTag: 5f0d0116-627c-4a5e-a034-7612e3d3ec4d
+		sourceLineageTag: tollsAmount
+		summarizeBy: sum
+		sourceColumn: tollsAmount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column totalAmount
+		dataType: double
+		lineageTag: e26e47f6-2b41-448c-ac15-14c991d39ff5
+		sourceLineageTag: totalAmount
+		summarizeBy: sum
+		sourceColumn: totalAmount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition nyc_taxi_yellow_2020_1 = entity
+		mode: directLake
+		source
+			entityName: nyc_taxi_yellow_2020_1
+			expressionSource: 'DirectLake - sampledata_br'
+
