@@ -1,0 +1,11 @@
+expression 'DirectLake - sampledata_br' =
+		let
+		    Source = AzureStorage.DataLake("https://onelake.dfs.fabric.microsoft.com/48efe0b3-b89c-41da-b038-0c2e6f9877ef/513b78ac-047e-40c3-bce9-ea499e792c40", [HierarchicalNavigation=true])
+		in
+		    Source
+	lineageTag: 5ce3ab7d-34bb-4108-8af6-4f731379a6c6
+
+	annotation PBI_IncludeFutureArtifacts = False
+
+	annotation PBI_RemovedChildren = [{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dbo].[abc]"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dbo].[public_holidays]"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dbo].[nyc_taxi_green_2020_11]"}},"objectType":"Table"}]
+
