@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "city_safety_analysis",
+    "description": "Analyze data distributions and highlight outliers from city_safety_seattle table"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e45986a1-9cc3-9287-4098-993198777604"
+  }
+}

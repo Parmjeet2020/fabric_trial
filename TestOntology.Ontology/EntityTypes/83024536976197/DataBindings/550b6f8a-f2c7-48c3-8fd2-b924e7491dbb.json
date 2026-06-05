@@ -1,0 +1,41 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/ontology/dataBinding/1.0.0/schema.json",
+  "id": "550b6f8a-f2c7-48c3-8fd2-b924e7491dbb",
+  "dataBindingConfiguration": {
+    "dataBindingType": "TimeSeries",
+    "timestampColumnName": "date",
+    "propertyBindings": [
+      {
+        "sourceColumnName": "countryOrRegion",
+        "targetPropertyId": "6164831884321603649"
+      },
+      {
+        "sourceColumnName": "countryRegionCode",
+        "targetPropertyId": "6164831885384420425"
+      },
+      {
+        "sourceColumnName": "date",
+        "targetPropertyId": "6164831882253326810"
+      },
+      {
+        "sourceColumnName": "holidayName",
+        "targetPropertyId": "6164831885426638166"
+      },
+      {
+        "sourceColumnName": "isPaidTimeOff",
+        "targetPropertyId": "6164831882634730750"
+      },
+      {
+        "sourceColumnName": "normalizeHolidayName",
+        "targetPropertyId": "6164831885170086660"
+      }
+    ],
+    "sourceTableProperties": {
+      "sourceType": "LakehouseTable",
+      "workspaceId": "00000000-0000-0000-0000-000000000000",
+      "itemId": "9e792c40-ea49-bce9-40c3-047e513b78ac",
+      "sourceTableName": "public_holidays",
+      "sourceSchema": null
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/ontology/dataBinding/1.0.0/schema.json",
+  "id": "fefa5386-18c0-466d-8ad1-9a2b5751a945",
+  "dataBindingConfiguration": {
+    "dataBindingType": "TimeSeries",
+    "timestampColumnName": "tpepDropoffDateTime",
+    "propertyBindings": [
+      {
+        "sourceColumnName": "doLocationId",
+        "targetPropertyId": "6151278576657886209"
+      },
+      {
+        "sourceColumnName": "endLat",
+        "targetPropertyId": "6151278579227335144"
+      },
+      {
+        "sourceColumnName": "endLon",
+        "targetPropertyId": "6151278576279904057"
+      },
+      {
+        "sourceColumnName": "extra",
+        "targetPropertyId": "6151278575961089189"
+      },
+      {
+        "sourceColumnName": "fareAmount",
+        "targetPropertyId": "6151278575963651100"
+      },
+      {
+        "sourceColumnName": "improvementSurcharge",
+        "targetPropertyId": "6151278578518993171"
+      },
+      {
+        "sourceColumnName": "mtaTax",
+        "targetPropertyId": "6151278578195892237"
+      },
+      {
+        "sourceColumnName": "passengerCount",
+        "targetPropertyId": "6151278575995085840"
+      },
+      {
+        "sourceColumnName": "paymentType",
+        "targetPropertyId": "6151278575985562434"
+      },
+      {
+        "sourceColumnName": "puLocationId",
+        "targetPropertyId": "6151278578963562724"
+      },
+      {
+        "sourceColumnName": "rateCodeId",
+        "targetPropertyId": "6151278577693054352"
+      },
+      {
+        "sourceColumnName": "startLat",
+        "targetPropertyId": "6151278576305191169"
+      },
+      {
+        "sourceColumnName": "startLon",
+        "targetPropertyId": "6151278575939435752"
+      },
+      {
+        "sourceColumnName": "storeAndFwdFlag",
+        "targetPropertyId": "6151278575692438576"
+      },
+      {
+        "sourceColumnName": "tipAmount",
+        "targetPropertyId": "6151278575812429361"
+      },
+      {
+        "sourceColumnName": "tollsAmount",
+        "targetPropertyId": "6151278576069336644"
+      },
+      {
+        "sourceColumnName": "totalAmount",
+        "targetPropertyId": "6151278577735509754"
+      },
+      {
+        "sourceColumnName": "tpepDropoffDateTime",
+        "targetPropertyId": "6151278576889602509"
+      },
+      {
+        "sourceColumnName": "tpepPickupDateTime",
+        "targetPropertyId": "6151278579308688959"
+      },
+      {
+        "sourceColumnName": "tripDistance",
+        "targetPropertyId": "6151278578801047929"
+      },
+      {
+        "sourceColumnName": "vendorID",
+        "targetPropertyId": "6151278579075320828"
+      }
+    ],
+    "sourceTableProperties": {
+      "sourceType": "LakehouseTable",
+      "workspaceId": "00000000-0000-0000-0000-000000000000",
+      "itemId": "9e792c40-ea49-bce9-40c3-047e513b78ac",
+      "sourceTableName": "nyc_taxi_yellow_2020_1",
+      "sourceSchema": null
+    }
+  }
+}
